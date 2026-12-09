@@ -342,9 +342,9 @@
           <context context-type="linenumber">77</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="1778667315705644158" datatype="html">
-        <source>An offline trail map of the Polish mountains, drawn in the colours of the trail signposts.</source>
-        <target>Una mappa dei sentieri offline delle montagne polacche, disegnata con i colori della segnaletica dei sentieri.</target>
+      <trans-unit id="219013919147807900" datatype="html">
+        <source>An offline map of the Polish mountains&apos; hiking trails and bike routes, drawn in the colours of their signposts.</source>
+        <target>Una mappa offline dei sentieri escursionistici e dei percorsi ciclabili delle montagne polacche, disegnata con i colori della loro segnaletica.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">apps/web/src/app/catalog/projects.ts</context>
           <context context-type="linenumber">85</context>

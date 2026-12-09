@@ -92,10 +92,10 @@ test.describe('home page', () => {
   });
 
   test('opens the full list for a link to an app outside the favourites', async ({ page }) => {
-    await page.goto('/#kozica');
+    await page.goto('/#darek');
 
     await expect(page.locator('.mf-filter input[value="all"]')).toBeChecked();
-    await expect(page.locator('#kozica')).toBeInViewport();
+    await expect(page.locator('#darek')).toBeInViewport();
   });
 
   test('a link to a favourite keeps the favourites', async ({ page }) => {

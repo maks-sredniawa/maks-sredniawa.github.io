@@ -33,6 +33,14 @@ export const projects: readonly Project[] = [
     links: [googlePlay('io.github.srednimax.urgent'), website('urgent')],
   },
   {
+    name: 'Kozica',
+    icon: 'kozica',
+    kind: 'android-app',
+    section: 'android-apps',
+    summary: $localize`An offline map of the Polish mountains' hiking trails and bike routes, drawn in the colours of their signposts.`,
+    links: [googlePlay('io.github.srednimax.kozica'), website('kozica')],
+  },
+  {
     name: 'Bevel',
     icon: 'bevel',
     kind: 'web-app',
@@ -76,14 +84,6 @@ export const projects: readonly Project[] = [
     section: 'wot-mods',
     summary: $localize`Hides every rented tank from the garage, WoT Plus ones too, and adds a Non-premium toggle to the garage filter popup. The toggle needs ${'<a href="https://gitlab.com/openwg/wot.gameface">'}:START_LINK:OpenWG Gameface${'</a>'}:CLOSE_LINK:, which most modpacks include.`,
     links: [latestRelease('wot-garage-filter-extras'), source('wot-garage-filter-extras')],
-  },
-  {
-    name: 'Kozica',
-    icon: 'kozica',
-    kind: 'android-app',
-    section: 'building',
-    summary: $localize`An offline trail map of the Polish mountains, drawn in the colours of the trail signposts.`,
-    links: [website('kozica')],
   },
   {
     name: 'Darek',
