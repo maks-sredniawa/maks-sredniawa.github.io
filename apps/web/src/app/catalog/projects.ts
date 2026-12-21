@@ -1,10 +1,11 @@
 import {
   chromeWebStore,
   googlePlay,
-  latestRelease,
   type Project,
   source,
   website,
+  wotModRelease,
+  wotModSource,
 } from './project';
 
 export const projects: readonly Project[] = [
@@ -80,7 +81,7 @@ export const projects: readonly Project[] = [
     kind: 'wot-mod',
     section: 'wot-mods',
     summary: $localize`Shows next to the crosshair the load time of every shell in an autoreloader magazine, the potential damage left in any magazine, how long an Ares gun needs to cool down, and an aim timer that also counts down the Type 71's dual accuracy. Needs ${'<a href="https://github.com/CH4MPi/GUIFlash">'}:START_LINK:GUIFlash${'</a>'}:CLOSE_LINK:, which most modpacks include.`,
-    links: [latestRelease('wot-gunner-hud'), source('wot-gunner-hud')],
+    links: [wotModRelease('gunner-hud'), wotModSource('mods/gunner-hud')],
   },
   {
     name: $localize`Ping Distance`,
@@ -88,7 +89,7 @@ export const projects: readonly Project[] = [
     kind: 'wot-mod',
     section: 'wot-mods',
     summary: $localize`Keeps the distance visible on map position pings, not only while your crosshair is on them.`,
-    links: [latestRelease('wot-ping-distance'), source('wot-ping-distance')],
+    links: [wotModRelease('ping-distance'), wotModSource('mods/ping-distance')],
   },
   {
     name: $localize`Garage Filter Extras`,
@@ -96,7 +97,7 @@ export const projects: readonly Project[] = [
     kind: 'wot-mod',
     section: 'wot-mods',
     summary: $localize`Hides every rented tank from the garage, WoT Plus ones too, and adds a Non-premium toggle to the garage filter popup. The toggle needs ${'<a href="https://gitlab.com/openwg/wot.gameface">'}:START_LINK:OpenWG Gameface${'</a>'}:CLOSE_LINK:, which most modpacks include.`,
-    links: [latestRelease('wot-garage-filter-extras'), source('wot-garage-filter-extras')],
+    links: [wotModRelease('garage-filter-extras'), wotModSource('mods/garage-filter-extras')],
   },
   {
     name: 'Darek',
@@ -152,7 +153,7 @@ export const projects: readonly Project[] = [
     kind: 'template',
     section: 'open-source',
     summary: $localize`A starting point for World of Tanks mods: Python 2.7 build, tests against stubbed game modules, CI, and a release on every version tag.`,
-    links: [source('wot-mod-template')],
+    links: [wotModSource('template')],
   },
   {
     name: 'wgmods CLI',

@@ -67,10 +67,18 @@ export const chromeWebStore = (href: string): ProjectLink => ({
   variant: 'go',
 });
 
-export const latestRelease = (repo: string): ProjectLink => ({
+const wotMods = `${github}/wot-mods`;
+
+export const wotModRelease = (mod: string): ProjectLink => ({
   label: $localize`Download`,
-  href: `${github}/${repo}/releases/latest`,
+  href: `${wotMods}/releases?q=${mod}&expanded=true`,
   variant: 'go',
+});
+
+export const wotModSource = (path: string): ProjectLink => ({
+  label: $localize`Source`,
+  href: `${wotMods}/tree/main/${path}`,
+  variant: 'plain',
 });
 
 export const website = (repo: string): ProjectLink => ({
