@@ -273,137 +273,137 @@
           <context context-type="linenumber">56</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="9204172994466208002" datatype="html">
-        <source>Shows next to the crosshair the load time of every shell in an autoreloader magazine, the potential damage left in any magazine, how long an Ares gun needs to cool down, and an aim timer that also counts down the Type 71&apos;s dual accuracy. Needs <x id="START_LINK" ctype="x-a" equiv-text="&apos;&lt;a href=&quot;https://github.com/CH4MPi/GUIFlash&quot;&gt;&apos;"/>GUIFlash<x id="CLOSE_LINK" ctype="x-a" equiv-text="&apos;&lt;/a&gt;&apos;"/>, which most modpacks include.</source>
-        <context-group purpose="location">
-          <context context-type="sourcefile">apps/web/src/app/catalog/projects.ts</context>
-          <context context-type="linenumber">69</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="5618700951293313592" datatype="html">
-        <source>Ping Distance</source>
-        <context-group purpose="location">
-          <context context-type="sourcefile">apps/web/src/app/catalog/projects.ts</context>
-          <context context-type="linenumber">73</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="4185459033723491661" datatype="html">
-        <source>Keeps the distance visible on map position pings, not only while your crosshair is on them.</source>
-        <context-group purpose="location">
-          <context context-type="sourcefile">apps/web/src/app/catalog/projects.ts</context>
-          <context context-type="linenumber">77</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="2375426491293764618" datatype="html">
-        <source>Garage Filter Extras</source>
-        <context-group purpose="location">
-          <context context-type="sourcefile">apps/web/src/app/catalog/projects.ts</context>
-          <context context-type="linenumber">81</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="6336534538494436049" datatype="html">
-        <source>Hides every rented tank from the garage, WoT Plus ones too, and adds a Non-premium toggle to the garage filter popup. The toggle needs <x id="START_LINK" ctype="x-a" equiv-text="&apos;&lt;a href=&quot;https://gitlab.com/openwg/wot.gameface&quot;&gt;&apos;"/>OpenWG Gameface<x id="CLOSE_LINK" ctype="x-a" equiv-text="&apos;&lt;/a&gt;&apos;"/>, which most modpacks include.</source>
-        <context-group purpose="location">
-          <context context-type="sourcefile">apps/web/src/app/catalog/projects.ts</context>
-          <context context-type="linenumber">85</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="6745904508755830237" datatype="html">
-        <source>A Polish voice assistant. Say <x id="START_POLISH" equiv-text="&apos;&lt;span lang=&quot;pl&quot;&gt;&apos;"/>&quot;Darek, otwórz bramę&quot;<x id="CLOSE_POLISH" equiv-text="&apos;&lt;/span&gt;&apos;"/> and he calls your gate opener, with everything running offline on the phone.</source>
-        <context-group purpose="location">
-          <context context-type="sourcefile">apps/web/src/app/catalog/projects.ts</context>
-          <context context-type="linenumber">93</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="3611950599988366245" datatype="html">
-        <source>Woodworking planner</source>
-        <context-group purpose="location">
-          <context context-type="sourcefile">apps/web/src/app/catalog/projects.ts</context>
-          <context context-type="linenumber">97</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="2866045852942258194" datatype="html">
-        <source>Plan a woodworking project in 3D in your browser and catch mistakes before you cut the first board, with nothing leaving your computer.</source>
-        <context-group purpose="location">
-          <context context-type="sourcefile">apps/web/src/app/catalog/projects.ts</context>
-          <context context-type="linenumber">101</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="218284361541799549" datatype="html">
-        <source>Take your meds</source>
-        <context-group purpose="location">
-          <context context-type="sourcefile">apps/web/src/app/catalog/projects.ts</context>
-          <context context-type="linenumber">105</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="1876156767740206217" datatype="html">
-        <source>List your medicines with an amount and times, and it reminds you at each one and records every dose you take, with nothing leaving your phone and no medical advice.</source>
-        <context-group purpose="location">
-          <context context-type="sourcefile">apps/web/src/app/catalog/projects.ts</context>
-          <context context-type="linenumber">109</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="1852497564948562992" datatype="html">
-        <source>Scores your darts from a photo of the board, so you don&apos;t tally them by hand. The photos never leave the phone.</source>
-        <context-group purpose="location">
-          <context context-type="sourcefile">apps/web/src/app/catalog/projects.ts</context>
-          <context context-type="linenumber">117</context>
-        </context-group>
-      </trans-unit>
       <trans-unit id="2035450512055700976" datatype="html">
         <source>Dark Mode for Gmail</source>
         <context-group purpose="location">
           <context context-type="sourcefile">apps/web/src/app/catalog/projects.ts</context>
-          <context context-type="linenumber">121</context>
+          <context context-type="linenumber">65</context>
         </context-group>
       </trans-unit>
       <trans-unit id="4496829025746948283" datatype="html">
         <source>Makes the whole of Gmail dark, message bodies included, where Gmail&apos;s own Dark theme leaves emails white. Unofficial, not affiliated with Google.</source>
         <context-group purpose="location">
           <context context-type="sourcefile">apps/web/src/app/catalog/projects.ts</context>
-          <context context-type="linenumber">125</context>
+          <context context-type="linenumber">69</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="9204172994466208002" datatype="html">
+        <source>Shows next to the crosshair the load time of every shell in an autoreloader magazine, the potential damage left in any magazine, how long an Ares gun needs to cool down, and an aim timer that also counts down the Type 71&apos;s dual accuracy. Needs <x id="START_LINK" ctype="x-a" equiv-text="&apos;&lt;a href=&quot;https://github.com/CH4MPi/GUIFlash&quot;&gt;&apos;"/>GUIFlash<x id="CLOSE_LINK" ctype="x-a" equiv-text="&apos;&lt;/a&gt;&apos;"/>, which most modpacks include.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">apps/web/src/app/catalog/projects.ts</context>
+          <context context-type="linenumber">82</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5618700951293313592" datatype="html">
+        <source>Ping Distance</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">apps/web/src/app/catalog/projects.ts</context>
+          <context context-type="linenumber">86</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4185459033723491661" datatype="html">
+        <source>Keeps the distance visible on map position pings, not only while your crosshair is on them.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">apps/web/src/app/catalog/projects.ts</context>
+          <context context-type="linenumber">90</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2375426491293764618" datatype="html">
+        <source>Garage Filter Extras</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">apps/web/src/app/catalog/projects.ts</context>
+          <context context-type="linenumber">94</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6336534538494436049" datatype="html">
+        <source>Hides every rented tank from the garage, WoT Plus ones too, and adds a Non-premium toggle to the garage filter popup. The toggle needs <x id="START_LINK" ctype="x-a" equiv-text="&apos;&lt;a href=&quot;https://gitlab.com/openwg/wot.gameface&quot;&gt;&apos;"/>OpenWG Gameface<x id="CLOSE_LINK" ctype="x-a" equiv-text="&apos;&lt;/a&gt;&apos;"/>, which most modpacks include.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">apps/web/src/app/catalog/projects.ts</context>
+          <context context-type="linenumber">98</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6745904508755830237" datatype="html">
+        <source>A Polish voice assistant. Say <x id="START_POLISH" equiv-text="&apos;&lt;span lang=&quot;pl&quot;&gt;&apos;"/>&quot;Darek, otwórz bramę&quot;<x id="CLOSE_POLISH" equiv-text="&apos;&lt;/span&gt;&apos;"/> and he calls your gate opener, with everything running offline on the phone.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">apps/web/src/app/catalog/projects.ts</context>
+          <context context-type="linenumber">106</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3611950599988366245" datatype="html">
+        <source>Woodworking planner</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">apps/web/src/app/catalog/projects.ts</context>
+          <context context-type="linenumber">110</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2866045852942258194" datatype="html">
+        <source>Plan a woodworking project in 3D in your browser and catch mistakes before you cut the first board, with nothing leaving your computer.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">apps/web/src/app/catalog/projects.ts</context>
+          <context context-type="linenumber">114</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="218284361541799549" datatype="html">
+        <source>Take your meds</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">apps/web/src/app/catalog/projects.ts</context>
+          <context context-type="linenumber">118</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1876156767740206217" datatype="html">
+        <source>List your medicines with an amount and times, and it reminds you at each one and records every dose you take, with nothing leaving your phone and no medical advice.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">apps/web/src/app/catalog/projects.ts</context>
+          <context context-type="linenumber">122</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1852497564948562992" datatype="html">
+        <source>Scores your darts from a photo of the board, so you don&apos;t tally them by hand. The photos never leave the phone.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">apps/web/src/app/catalog/projects.ts</context>
+          <context context-type="linenumber">130</context>
         </context-group>
       </trans-unit>
       <trans-unit id="1754155080487077659" datatype="html">
         <source>Counts your archery score from a few photos of the target, so you don&apos;t tally the arrows by hand. The photos never leave the phone.</source>
         <context-group purpose="location">
           <context context-type="sourcefile">apps/web/src/app/catalog/projects.ts</context>
-          <context context-type="linenumber">133</context>
+          <context context-type="linenumber">138</context>
         </context-group>
       </trans-unit>
       <trans-unit id="3834310203554829101" datatype="html">
         <source>Android starter</source>
         <context-group purpose="location">
           <context context-type="sourcefile">apps/web/src/app/catalog/projects.ts</context>
-          <context context-type="linenumber">137</context>
+          <context context-type="linenumber">142</context>
         </context-group>
       </trans-unit>
       <trans-unit id="8748712484322938162" datatype="html">
         <source>A starting point for offline Android apps: Compose skeleton, release pipeline, CI gates and device-driven UI checks.</source>
         <context-group purpose="location">
           <context context-type="sourcefile">apps/web/src/app/catalog/projects.ts</context>
-          <context context-type="linenumber">141</context>
+          <context context-type="linenumber">146</context>
         </context-group>
       </trans-unit>
       <trans-unit id="3953340564341868248" datatype="html">
         <source>WoT mod template</source>
         <context-group purpose="location">
           <context context-type="sourcefile">apps/web/src/app/catalog/projects.ts</context>
-          <context context-type="linenumber">145</context>
+          <context context-type="linenumber">150</context>
         </context-group>
       </trans-unit>
       <trans-unit id="4308434507082833297" datatype="html">
         <source>A starting point for World of Tanks mods: Python 2.7 build, tests against stubbed game modules, CI, and a release on every version tag.</source>
         <context-group purpose="location">
           <context context-type="sourcefile">apps/web/src/app/catalog/projects.ts</context>
-          <context context-type="linenumber">149</context>
+          <context context-type="linenumber">154</context>
         </context-group>
       </trans-unit>
       <trans-unit id="2622365120634251232" datatype="html">
         <source>Uploads a new World of Tanks mod version to the official Mod Hub (wgmods.net) from the terminal. Unofficial, not affiliated with Wargaming.</source>
         <context-group purpose="location">
           <context context-type="sourcefile">apps/web/src/app/catalog/projects.ts</context>
-          <context context-type="linenumber">157</context>
+          <context context-type="linenumber">162</context>
         </context-group>
       </trans-unit>
       <trans-unit id="5697990489745084532" datatype="html">
