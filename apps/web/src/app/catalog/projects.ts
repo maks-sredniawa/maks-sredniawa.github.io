@@ -62,6 +62,19 @@ export const projects: readonly Project[] = [
     ],
   },
   {
+    name: $localize`Dark Mode for Gmail`,
+    icon: 'gmail-dark-mode',
+    kind: 'chrome-extension',
+    section: 'chrome-extensions',
+    summary: $localize`Makes the whole of Gmail dark, message bodies included, where Gmail's own Dark theme leaves emails white. Unofficial, not affiliated with Google.`,
+    links: [
+      chromeWebStore(
+        'https://chromewebstore.google.com/detail/dark-mode-for-gmail-unoff/pmboaadpeifbjllaapblkhcgcdkicabd',
+      ),
+      website('gmail-dark-mode'),
+    ],
+  },
+  {
     name: 'Gunner HUD',
     icon: 'wot-gunner-hud',
     kind: 'wot-mod',
@@ -116,14 +129,6 @@ export const projects: readonly Project[] = [
     section: 'building',
     summary: $localize`Scores your darts from a photo of the board, so you don't tally them by hand. The photos never leave the phone.`,
     links: [website('darts-scorer')],
-  },
-  {
-    name: $localize`Dark Mode for Gmail`,
-    icon: 'gmail-dark-mode',
-    kind: 'chrome-extension',
-    section: 'building',
-    summary: $localize`Makes the whole of Gmail dark, message bodies included, where Gmail's own Dark theme leaves emails white. Unofficial, not affiliated with Google.`,
-    links: [website('gmail-dark-mode')],
   },
   {
     name: 'Archery Scorer',
