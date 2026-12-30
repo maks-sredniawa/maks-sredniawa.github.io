@@ -422,6 +422,14 @@
           <context context-type="linenumber">133</context>
         </context-group>
       </trans-unit>
+      <trans-unit id="3677635888451486392" datatype="html">
+        <source>Your own cloud storage: reach the files on your computer from your phone, wherever you are, and back up new photos to it. They go to your computer and nowhere else.</source>
+        <target>Il tuo spazio cloud personale: raggiungi i file del tuo computer dal telefono, ovunque ti trovi, e salvaci una copia delle nuove foto. Finiscono sul tuo computer e da nessun’altra parte.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">apps/web/src/app/catalog/projects.ts</context>
+          <context context-type="linenumber">147</context>
+        </context-group>
+      </trans-unit>
       <trans-unit id="3834310203554829101" datatype="html">
         <source>Android starter</source>
         <target>Android starter</target>
