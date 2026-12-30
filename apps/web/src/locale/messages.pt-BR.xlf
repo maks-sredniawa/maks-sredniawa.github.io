@@ -424,7 +424,7 @@
       </trans-unit>
       <trans-unit id="3677635888451486392" datatype="html">
         <source>Your own cloud storage: reach the files on your computer from your phone, wherever you are, and back up new photos to it. They go to your computer and nowhere else.</source>
-        <target>Seu próprio armazenamento em nuvem: acesse os arquivos do seu computador pelo celular, de onde estiver, e faça nele o backup das fotos novas. Eles vão para o seu computador e para nenhum outro lugar.</target>
+        <target>Seu próprio armazenamento em nuvem: acesse os arquivos do seu computador pelo celular, de onde estiver, e faça no computador o backup das fotos novas. Eles vão para o seu computador e para nenhum outro lugar.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">apps/web/src/app/catalog/projects.ts</context>
           <context context-type="linenumber">147</context>
