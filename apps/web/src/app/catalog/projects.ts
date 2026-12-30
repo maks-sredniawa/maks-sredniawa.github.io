@@ -140,6 +140,14 @@ export const projects: readonly Project[] = [
     links: [website('archery-scorer')],
   },
   {
+    name: 'Larder',
+    icon: 'larder',
+    kind: 'android-app',
+    section: 'building',
+    summary: $localize`Your own cloud storage: reach the files on your computer from your phone, wherever you are, and back up new photos to it. They go to your computer and nowhere else.`,
+    links: [website('larder')],
+  },
+  {
     name: $localize`Android starter`,
     icon: 'android-starter',
     kind: 'template',
